@@ -1,60 +1,41 @@
-
-<h2 align="left">Hello world! My name is Sameer and I am a 2nd-year student at IIT Guwahati, passionate about learning and building efficient solutions in the world of software development. My areas of focus include:<br><br>🌐 Web Development<br>💻 Programming in Java, Python, C++, and C<br>📚 Exploring Data Structures and Algorithms (DSA)<br>I am continuously working on improving my skills and contributing to projects that challenge me to grow as a developer. Feel free to explore my repositories and connect with me! 🚀</h2>
-
-###
-
-<img align="right" height="200" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2p4aXRzYmIyc3N1NnBlZ3Z1aTJqYmppMjhtaWhiNGZzdHZnZ2FqayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ojQCfNt3Oii5PD4W1u/giphy.gif"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="30" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/premierepro/premierepro-original.svg" height="30" alt="premierepro logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/aftereffects/aftereffects-original.svg" height="30" alt="aftereffects logo"  />
-</div>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sameerkakmal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sameerkakmal" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/sameerakmal" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="sameerakmal" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/sameerakmal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="sameerakmal" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/sameerakmal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="sameerakmal" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sameerakmal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sameerakmal" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/sameerakmal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="sameerakmal" height="30" width="40" /></a>
-</p>
-
-###
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sameerakmal&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sameerakmal&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+
+# Syed Sameer Akmal
+
+**Agentic AI · Generative AI · Full-Stack Development**
+
+Software builder based in Bengaluru, India. I connect thoughtful user interfaces and backend APIs with multi-step LLM workflows, real-time systems, and computer vision.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-syedsameerakmal.vercel.app-18181B?style=flat-square&logo=vercel&logoColor=18181B&labelColor=F4F4F5)](https://syedsameerakmal.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sameerakmal-18181B?style=flat-square&logo=linkedin&logoColor=18181B&labelColor=F4F4F5)](https://www.linkedin.com/in/sameerakmal/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-700%2B_Solved-18181B?style=flat-square&logo=leetcode&logoColor=18181B&labelColor=F4F4F5)](https://leetcode.com/u/sameerakmal)
+[![Email](https://img.shields.io/badge/Email-sameer2akhmal%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=18181B&labelColor=F4F4F5)](mailto:sameer2akhmal@gmail.com)
+
 </div>
 
-###
+---
 
-<img src="https://raw.githubusercontent.com/sameerakmal/sameerakmal/output/snake.svg" alt="Snake animation" />
+### Technical Skills
 
-###
-###
+![LangGraph](https://img.shields.io/badge/LangGraph-27272A?style=flat-square)
+![Python](https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-27272A?style=flat-square&logo=typescript&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=FFFFFF)
+![Next.js](https://img.shields.io/badge/Next.js-27272A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-27272A?style=flat-square&logo=fastapi&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-27272A?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-27272A?style=flat-square&logo=docker&logoColor=FFFFFF)
 
+- **Agentic & Generative AI:** `LangGraph` · `LiveKit Agents` · `Multi-Agent Systems` · `Tool Calling` · `Structured Outputs` · `Human-in-the-Loop (HITL)` · `LLM Evaluation & Guardrails` · `Google Gemini API` · `Groq API` · `OpenRouter` · `STT / TTS`
+- **Languages & Frontend:** `Python` · `TypeScript` · `JavaScript` · `Java` · `C++` · `SQL` · `React` · `Next.js` · `Tailwind CSS` · `Bootstrap` · `Vite` · `TanStack Query`
+- **Backend & Vision:** `FastAPI` · `Node.js` · `Express` · `REST APIs` · `Socket.IO` · `WebSockets` · `Pydantic` · `SQLAlchemy` · `OpenCV` · `PaddleOCR` · `MediaPipe`
+- **Databases, Cloud & Tools:** `PostgreSQL` · `PostGIS` · `MongoDB` · `SQLite` · `Alembic` · `Docker` · `Vercel` · `Render` · `Azure` · `Cloudflare Workers AI` · `CI/CD` · `FFmpeg` · `Git`
 
+### Currently Exploring
+
+`LangChain` · `Model Context Protocol (MCP)` · `RAG & Vector Search` · `Long-Term Agent Memory`
+
+### Education & Achievements
+
+- **Indian Institute of Technology, Guwahati (IIT Guwahati)** — B.Sc. (Hons) in Data Science and Artificial Intelligence (`2023 – Present`)
+- **700+ DSA Problems Solved** across [LeetCode](https://leetcode.com/u/sameerakmal) and coding platforms
